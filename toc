@@ -1,0 +1,45 @@
+flowchart TB
+
+%% CONTEXT
+A[Context:<br/>• Intensifying climate hazards<br/>• Fiscal constraints & debt<br/>• Inequality & fragility<br/>• Systemic & cascading risks]
+
+A --> B[Core Problem:<br/>Reactive, fragmented and under-financed recovery<br/>that recreates risk and exclusion]
+
+%% CA4 CORE INTERVENTION
+B --> C[CA4: Recovery Readiness<br/>Institutionalizing risk-informed,<br/>inclusive recovery before disasters]
+
+%% PATHWAYS
+C --> P1
+C --> P2
+C --> P3
+C --> P4
+C --> P5
+
+P1[Pathway 1:<br/>Recovery Readiness Assessments<br/>& After-Action Reviews]
+P2[Pathway 2:<br/>Pre-agreed Recovery Governance<br/>& Coordination Frameworks]
+P3[Pathway 3:<br/>Pre-arranged Recovery Financing<br/>& Fiscal Integration]
+P4[Pathway 4:<br/>Capacity Development for<br/>Inclusive & BBB Recovery]
+P5[Pathway 5:<br/>Peer Learning, Advocacy<br/>& Global Coherence]
+
+%% OUTPUTS
+P1 --> O1[Evidence on recovery gaps<br/>& priorities]
+P2 --> O2[Clear institutional roles<br/>& inclusive decision-making]
+P3 --> O3[Predictable financing<br/>for recovery]
+P4 --> O4[Operational capacity for<br/>housing & infrastructure recovery]
+P5 --> O5[Shared good practice &<br/>political commitment]
+
+%% INTERMEDIATE OUTCOMES
+O1 --> I1
+O2 --> I1
+O3 --> I1
+O4 --> I1
+O5 --> I1
+
+I1[Intermediate Outcomes:<br/>• Faster recovery start-up<br/>• Reduced fragmentation<br/>• Inclusive recovery processes<br/>• Lower risk of rebuilding vulnerability]
+
+%% FINAL OUTCOME
+I1 --> F[Outcome (2026–2027):<br/>Timely, inclusive and risk-informed<br/>recovery implemented after disasters]
+
+%% IMPACT
+F --> I[Impact:<br/>Disasters no longer reverse development gains;<br/>countries recover stronger and more resilient]
+
